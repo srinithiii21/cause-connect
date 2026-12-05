@@ -1,0 +1,199 @@
+
+/* DONATION PAGE - CAUSECONNECT */
+
+.donate-page {
+  min-height: 100vh;
+  background: #faf9f5;
+  color: #183c32;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.donate-page * {
+  box-sizing: border-box;
+}
+
+.donate-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 10%;
+  background: #faf9f5;
+  border-bottom: 1px solid #e8ede2;
+}
+
+.donate-logo {
+  font-size: 25px;
+  font-weight: 700;
+  color: #183c32;
+  text-decoration: none;
+}
+
+.donate-logo span {
+  color: #e58b45;
+}
+
+.donate-back {
+  color: #183c32;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.donate-hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: #e8ede2;
+}
+
+.donate-page .eyebrow {
+  color: #e58b45;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.donate-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.donate-hero h1 span {
+  color: #e58b45;
+}
+
+.donate-hero > p:last-child {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+  color: #64756c;
+}
+
+.donate-payment {
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.donate-payment h2,
+.donate-impact h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.donate-payment > p:not(.eyebrow) {
+  color: #718078;
+  line-height: 1.7;
+}
+
+.donate-qr-card {
+  max-width: 370px;
+  margin: 35px auto 0;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(24, 60, 50, 0.09);
+}
+
+.donate-qr-card img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  margin: auto;
+  object-fit: contain;
+}
+
+.donate-qr-card h3 {
+  margin: 22px 0 8px;
+  letter-spacing: 1px;
+  font-size: 18px;
+}
+
+.donate-qr-card p {
+  color: #718078;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.donate-impact {
+  padding: 75px 10%;
+  text-align: center;
+  background: #e8ede2;
+}
+
+.donate-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.donate-info-grid > div {
+  padding: 30px 22px;
+  background: #faf9f5;
+  border-radius: 14px;
+}
+
+.donate-info-grid span {
+  font-size: 35px;
+}
+
+.donate-info-grid h3 {
+  margin: 15px 0 10px;
+}
+
+.donate-info-grid p {
+  color: #718078;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.donate-footer {
+  padding: 40px 20px;
+  text-align: center;
+  background: #183c32;
+  color: #ffffff;
+}
+
+.donate-footer p {
+  color: #d5dfd8;
+}
+
+.donate-footer a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #e8ede2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .donate-navbar {
+    padding: 18px 6%;
+  }
+
+  .donate-hero {
+    padding: 65px 20px;
+  }
+
+  .donate-impact {
+    padding: 60px 6%;
+  }
+
+  .donate-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donate-payment h2,
+  .donate-impact h2 {
+    font-size: 29px;
+  }
+}
+.donate-qr-card img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 20px auto;
+  object-fit: contain;
+}

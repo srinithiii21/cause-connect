@@ -1,6 +1,7 @@
 
 import { type FormEvent, useState } from 'react'
 import './App.css'
+import { Link } from 'react-router-dom'
 
 function App() {
   const [volunteerMessage, setVolunteerMessage] = useState('')
@@ -59,6 +60,9 @@ function App() {
         <a href="#involved" className="nav-button">
           Join Us →
         </a>
+        <Link to="/donate" className="nav-button">
+        DONATIONS →
+      </Link>
       </nav>
 
       {/* ORIGINAL HERO SECTION - PRESERVED */}
